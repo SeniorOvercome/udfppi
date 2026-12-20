@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+prd.md
+
+# Secrets
+.env
+
+# Runtime data (SQLite db, traces)
+data/
+
+# Eval run outputs
+evals/results/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
